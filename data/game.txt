@@ -1,0 +1,58 @@
+player:chef
+map:r23
+    room:r23,kitchen,✨🥣🍳 Kitchen ✨🥣🍳,false
+        equipment:k1,knife,🔪 A sharp blade for cutting vegetables,false,chop ,v1,i1,You chop potatos into fries - chopped potatoes added to your inventory.
+        equipment:p1,pan,🍳 Pan used to cook ingredients,false,cook,i2,f2,You cook the chicken - cooked chicken added to your inventory.
+        equipment:p2,fryer,🎛️  Deep fryer used to fry ingredients,false,cook,i1,f1,You fry the chopped potatoes - fries added to your inventory.
+        equipment:k2,key,🔑 Key used to unlock draw,false,use,c1,i3,You unlock the draw - bread added to your inventory.
+        equipment:o1,oven,🎛️ Oven used for baking,false,cook,i10,m2,You create a cupcake - cupcake added to your inventory.
+        container:c1,draw,🗄️ A drawer containing burger bun.,false
+        item:i1,potato,🍠 Chopped potato to be fried,true
+        item:i3,bun,🥯 Burger bun use for making a burger,true
+        item:f2,chicken,🍗 Cooked chicken to be used in a meal,true
+        item:f1,fries,🍟 Crispy fries to be served with burger,true
+        item:f4,burger,🍔 To be combined with fries for final meal,true
+        item:m1,dinner,🍛 Final meal ready to be delivered,true
+        item:i8,wet,🥣 To be combined with dry for final meal,true
+        item:i9,dry,🍚 To be combined with wet for final meal,true
+        item:i10,batter,🍜 Batter in cupcake tins - Cook in oven,true
+        item:m2,cupcake,🧁 Final meal ready to be delivered,true
+        exit:e1,north,🚪 A door to the north,r18,false
+    room:r22,butchers,🥩🍖✨ Sam's Butchery ✨🍖🥩,false
+        item:i2,chicken,🐓 A raw chicken thigh fillet,false
+        exit:e2,north,🚪 A door to the north,r17,false
+    room:r24,market,🐓🥚🍅✨ Bisola's Farmers Market ✨🍅🥚🐓.,false
+        item:v1,potato,🥔 British baking potato,false
+        item:i4,flour,🍨 Self raising flour,false
+        item:i5,egg,🥚 Room temperature egg,false
+        item:i6,milk,🥛 Fresh whole milk,false
+        item:i7,sugar,🍚 Caster sugar used for baking,false
+        exit:e3,north,🚪 A door to the north,r19,false
+    room:r17,path,🪨🍂✨ Path ✨🍂🪨,false
+        exit:e4,east,🛤️  A path to the east,r18,false
+        exit:e5,south,🛤️  A path to the south - Leads to Butchery,r22,false
+    room:r18,path,🪨🍂✨ Path ✨🍂🪨,false
+        exit:e6,north,🛤️  A path to the north - There seems to be something there...,r13,false
+        exit:e7,east,🛤️  A path to the east,r19,false
+        exit:e8,south,🛤️  A path to the south - Leads to kitchen,r23,false
+        exit:e9,west,🛤️  A path to the west,r17,false
+    room:r19,path,🪨🍂✨ Path ✨🍂🪨,false
+        exit:e10,south,🛤️  A path to the south - Leads to Market,r24,false
+        exit:e11,west,🛤️  A path to the west,r18,false
+    room:r13,path,🪨🍂✨ Path ✨🍂🪨,false
+        equipment:k3,tipkey,🔑 Key used to unlock tipbox,false,use,c2,t1,You unlock the tipbox - tip added to your inventory.
+        container:c2,tipbox,💰 A box containing an additional tip.,false
+        item:t1,tip,💵 An additional tip,true
+        exit:e12,north,🛤️  A path to the north,r8,false
+        exit:e13,south,🛤️  A path to the south,r18,false
+    room:r8,path,🪨🍂✨ Path ✨🍂🪨,false
+        exit:e14,east,🛤️  A path to the east - Leads to a Villa,r9,false
+        exit:e15,south,🛤️  A path to the south - There seems to be something there...,r13,false
+        exit:e16,west,🛤️  A path to the west - Leads to a Penthouse,r7,false
+    room:r7,house,🏡🌳✨ Estonia Richards' Penthouse ✨🌳🏡,false
+        exit:e17,east,🛤️  A path to the east,r8,false
+    room:r9,house,🏡🌳✨ Tobias Adebayo's Villa ✨🌳🏡",false
+        exit:e18,west,🛤️  A path to the west,r8,false
+        
+
+
